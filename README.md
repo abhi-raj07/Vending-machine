@@ -1,5 +1,4 @@
-# Vending-machine
-Code for a simple vending machine 
+
 from decimal import Decimal, InvalidOperation
 
 products = {
